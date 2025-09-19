@@ -1,0 +1,40 @@
+.ajuda {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 60%;
+    height: 200px;
+    background-color: #1cad8bb9;
+    margin-top: 50px;
+    margin-left: 270px;
+    border-radius: 18px;
+    box-shadow: rgba(38, 39, 39, 0.4) 5px 5px, rgba(38, 39, 38, 0.288) 10px 10px, rgba(38, 39, 38, 0.192) 15px 15px, rgba(38, 39, 38, 0.192) 20px 20px, rgba(38, 39, 38, 0.192) 25px 25px;
+}
+
+.ajuda button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    width: 170px;
+    height: 40px;
+    margin: 90px;
+    background-color: #fff;
+    border-radius: 12px;
+}
+
+.ajuda button a {
+    text-decoration: none;
+    color: #1cad8bb9;
+    font-weight: 600;
+    font-size: 15px;
+}
+
+.ajuda h2 {
+     margin: 30px;
+     color: #4c4d5f;
+}
+
+.ajuda p {
+    color: #fff;
+}

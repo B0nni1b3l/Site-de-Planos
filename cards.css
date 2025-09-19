@@ -1,0 +1,158 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.main {
+    justify-content: center;
+    display: flex;
+}
+
+.card {
+    margin: 50px;
+    background-color: #ffffff;
+    width: 300px;
+    height: 500px;
+    border-radius: 15px;
+    box-shadow: rgba(255, 255, 255, 0.1) 0px 1px 1px 0px inset, rgba(50, 50, 93, 0.25) 0px 50px 100px -20px, rgba(0, 0, 0, 0.3) 0px 30px 60px -30px;
+}
+
+.titulo {
+    align-items: center;
+    margin: 18px;
+    margin-top: 7px;
+}
+
+.card p {
+    margin: 15px;
+    font-size: 15px;
+}
+
+.card h3 {
+    margin: 15px;
+    font-size: 30px;
+}
+
+.card li{
+    margin-top: 15px;
+    margin-left: 38px;
+    font-size: 12px;
+    list-style: none;
+}
+
+.card button{
+    margin-left: 38px;
+    margin-top: 8px;
+    border: none;
+    background-color: #019e7a;
+    color: #ffffff;
+    height: 25px;
+    width: 220px;
+    border-radius: 5px;
+}
+
+.card button:hover {
+    background-color: #019e79c5;
+}
+
+.card h3::after {
+    content: '';
+    display: block;
+    width: 17rem;
+    height: 0.2rem;
+    background-color: #019e7a;
+    margin: 0 auto;
+    position: absolute;
+    border-radius: 10px;
+}
+
+.fa-solid {
+    color: #019e7a;
+}
+
+.mensal {
+    justify-content: center;
+    display: flex;
+}
+
+.card-mensal {
+    margin: 50px;
+    background-color: #ffffff;
+    width: 300px;
+    height: 500px;
+    border-radius: 15px;
+    box-shadow: rgba(255, 255, 255, 0.1) 0px 1px 1px 0px inset, rgba(50, 50, 93, 0.25) 0px 50px 100px -20px, rgba(0, 0, 0, 0.3) 0px 30px 60px -30px;
+}
+
+.titulo-mensal {
+    align-items: center;
+    margin: 18px;
+    margin-top: 7px;
+}
+
+.card-mensal p {
+    margin: 15px;
+    font-size: 15px;
+}
+
+.card-mensal h3 {
+    margin: 15px;
+    font-size: 30px;
+}
+
+.card-mensal li{
+    margin-top: 15px;
+    margin-left: 38px;
+    font-size: 12px;
+    list-style: none;
+}
+
+.card-mensal button{
+    margin-left: 38px;
+    margin-top: 8px;
+    border: none;
+    background-color: #019e7a;
+    color: #ffffff;
+    height: 25px;
+    width: 220px;
+    border-radius: 5px;
+}
+
+.card-mensal button:hover {
+    background-color: #019e79c5;
+}
+
+.card-mensal h3::after {
+    content: '';
+    display: block;
+    width: 17rem;
+    height: 0.2rem;
+    background-color: #019e7a;
+    margin: 0 auto;
+    position: absolute;
+    border-radius: 10px;
+}
+
+.fa-solid {
+    color: #019e7a;
+}
+
+.hidden {
+    display: none;
+} 
+
+.toggle-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    position: relative;
+    padding: 0 10px;
+}
+
+.price-label {
+    font-size: 1em;
+    font-weight: bold;
+    color: #444;
+    transition: color 0.3s ease;
+}
